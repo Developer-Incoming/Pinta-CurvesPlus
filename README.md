@@ -1,12 +1,18 @@
 # Curves+ for Pinta 3.1+
 
-**Curves+** is an advanced adjustment add-in for [Pinta 3.1+](https://www.pinta-project.com/), inspired by pyrochild's classic Paint.NET *Curves+* plugin and expanded with modern perceptual color spaces, dual-view histograms, and cross-format preset support.
+**Curves+** is an advanced adjustment add-in for [Pinta 3.1+](https://www.pinta-project.com), inspired by pyrochild's classic Paint.NET [*Curves+*](https://github.com/bsneeze/pdn-curvesplus) plugin and expanded with modern perceptual color spaces, dual-view histograms, and cross-format preset support.
+
+## Installing
+1. Open Pinta (3.1.0 or newer).
+2. Go to **Add-ins -> Add-in Manager...**
+3. Click **Install from file...** and select [`CurvesPlus.1.0.0.mpack`](../../releases/download/Release/CurvesPlus.1.0.0.mpack).
+4. Launch from **Adjustments -> Curves+...** (`Ctrl+Alt+M`).
 
 It registers under **Adjustments -> Curves+...** (shortcut: `Ctrl+Alt+M`).
 
 ## Features
 
-### 9 Color & Transfer Modes
+### 9 Color & Conversion Modes
 - **Luminosity** — adjusts tonal brightness without hue shifts.
 - **RGB** — independent Red, Green, and Blue curves.
 - **HSV** — Hue, Saturation, and Value curves (with full-spectrum hue visualization).
@@ -40,18 +46,13 @@ It registers under **Adjustments -> Curves+...** (shortcut: `Ctrl+Alt+M`).
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 - `Mono.Addins.UtilTool` (`dotnet tool install --global Mono.Addins.UtilTool`)
 - `unzip`
+- [Pinta](https://github.com/PintaProject/Pinta) submodule in repository during build.
 
 ### Build, Test & Package
 ```bash
-git clone --recurse-submodules <repo-url>
+git clone --recurse-submodules https://github.com/Developer-Incoming/Pinta-CurvesPlus.git
 cd Curves+
 ./build.sh
 ```
 
 `./build.sh` compiles `CurvesPlus.sln` in `Release` configuration, runs the xUnit test suite (`CurvesPlus.Tests`), and packs `CurvesPlus.1.0.0.mpack` in the repository root.
-
-## Installing in Pinta 3.1+
-1. Open Pinta (3.1.0 or newer).
-2. Go to **Add-ins -> Add-in Manager...**
-3. Click **Install from file...** and select `CurvesPlus.1.0.0.mpack`.
-4. Launch from **Adjustments -> Curves+...** (`Ctrl+Alt+M`).

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CurvesPlusXMLFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <CurveMode>Advanced</CurveMode>
+  <AdvancedCurveIn>H</AdvancedCurveIn>
+  <AdvancedCurveOut>S</AdvancedCurveOut>
+  <CurveDrawMode>Spline</CurveDrawMode>
+  <ControlPoints>
+    <Curve>
+      <Point X="0" Y="192" />
+      <Point X="20" Y="150" />
+      <Point X="48" Y="48" />
+      <Point X="72" Y="48" />
+      <Point X="184" Y="48" />
+      <Point X="208" Y="48" />
+      <Point X="236" Y="150" />
+      <Point X="255" Y="192" />
+    </Curve>
+  </ControlPoints>
+  <AdvancedBlendMode>Scale</AdvancedBlendMode>
+</CurvesPlusXMLFile>

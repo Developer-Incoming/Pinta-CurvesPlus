@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CurvesPlusXMLFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <CurveMode>Oklab</CurveMode>
+  <AdvancedCurveIn>A</AdvancedCurveIn>
+  <AdvancedCurveOut>A</AdvancedCurveOut>
+  <CurveDrawMode>Spline</CurveDrawMode>
+  <ControlPoints>
+    <Curve>
+      <Point X="0" Y="0" />
+      <Point X="64" Y="44" />
+      <Point X="192" Y="212" />
+      <Point X="255" Y="255" />
+    </Curve>
+    <Curve>
+      <Point X="0" Y="0" />
+      <Point X="16" Y="0" />
+      <Point X="128" Y="128" />
+      <Point X="240" Y="255" />
+      <Point X="255" Y="255" />
+    </Curve>
+    <Curve>
+      <Point X="0" Y="0" />
+      <Point X="16" Y="0" />
+      <Point X="128" Y="128" />
+      <Point X="240" Y="255" />
+      <Point X="255" Y="255" />
+    </Curve>
+  </ControlPoints>
+</CurvesPlusXMLFile>
